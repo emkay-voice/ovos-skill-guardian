@@ -401,3 +401,12 @@ def test_does_not_offer(skill, retried, monkeypatch, case):
         skill._on_failure(Message("complete_intent_failure", {}, ctx))
     skill._on_handled(Message("ovos.utterance.handled", {}, ctx))
     assert not asked and not retried
+
+
+def test_what_another_device_asked_here_did_not_go_out():
+    asked_here = dict(entry("peer", "peer:b-tab", "ovos-PHAL-plugin-peers", service="Bedroom tablet"),
+                      method="PEER", direction="in")
+    asked_there = dict(asked_here, direction="out", service="Pi by the router")
+    assert not pkg.went_out(asked_here)
+    assert pkg.went_out(asked_there)
+    assert not pkg.went_out(entry("self", "app.emkay.ai", "emkay"))

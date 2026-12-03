@@ -99,6 +99,13 @@ def where(module: str, local: tuple, browser: tuple) -> str:
     return "server"
 
 
+def went_out(e: dict) -> bool:
+    """Did this leave the device? Not the site's own files (the assistant
+    itself), and not what another of my devices asked this one to do
+    (ovos-PHAL-plugin-peers notes those with "direction": "in")."""
+    return e.get("kind") != "self" and e.get("direction") != "in"
+
+
 def summarize(entries: list) -> list:
     """The services in `entries`, most used first: kind, service, how many
     times, the hosts, when last, and how many were refused (local only)."""
@@ -323,7 +330,7 @@ class GuardianSkill(OVOSSkill):
             return self.speak_dialog("no_log")
         # the site's own files (the assistant itself) are not "sent out", nor
         # are requests refused in local only ("blocked": they never left)
-        out = [e for e in entries if e.get("kind") != "self" and not e.get("blocked")]
+        out = [e for e in entries if went_out(e) and not e.get("blocked")]
         if not out:
             return self.speak_dialog("sent_nothing")
         counts = Counter(self.service_name(e) for e in out)
@@ -382,7 +389,7 @@ class GuardianSkill(OVOSSkill):
         entries = self.network_log(turn["t"] - 1)
         if entries is not None:
             until = (self.turns.get(self._session(message), {}).get("now") or {}).get("t", time.time())
-            out = [e for e in entries if e.get("kind") != "self" and not e.get("blocked")
+            out = [e for e in entries if went_out(e) and not e.get("blocked")
                    and e.get("t", 0) / 1000 <= until]
             services = sorted({self.service_name(e) for e in out})
             parts.append(self.dialog_renderer.render("happened_sent", {"list": self.join(services)})
@@ -505,7 +512,7 @@ class GuardianSkill(OVOSSkill):
                 "since": since, "until": until, "services": [], "entries": [], "total": 0,
                 "refused": 0, "service_count": 0, "nothing": False}
         if entries is not None:
-            entries = [e for e in entries if e.get("kind") != "self" and e.get("t", 0) / 1000 <= until]
+            entries = [e for e in entries if went_out(e) and e.get("t", 0) / 1000 <= until]
             services = summarize(entries)
             # the times in seconds, as the page shows them
             data["services"] = [dict(s, key=f"{s['kind']}:{s['service']}", last_s=s["last"] / 1000)
