@@ -146,4 +146,4 @@ The page switches local only with `ovos.local_only` itself, as "go offline" does
 
 ## License
 
-Apache-2.0
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
