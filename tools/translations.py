@@ -1,5 +1,6 @@
 """Writes the intents and dialogs for the languages Emkay ships besides
-English and Danish (those are in locale/ by hand), so they can be reviewed
+English, Danish, Swedish and Norwegian Bokmål (those are in locale/ by hand;
+Swedish and Norwegian are machine translated, emkay-voice/design#3), so they can be reviewed
 and corrected in one place. Run from the repository root:
 
     python tools/translations.py

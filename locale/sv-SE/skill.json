@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-guardian.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-guardian",
+  "package_name": "ovos-skill-guardian",
+  "pip_spec": "ovos-skill-guardian",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Väktare",
+  "description": "Din integritet med rösten: vad assistenten har skickat ut i dag, vem som hör vad du säger, och att gå offline så att inget av det du säger lämnar enheten.",
+  "examples": [
+    "Vad har du skickat ut i dag?",
+    "Vem hör vad jag säger?",
+    "Vad hände nyss?",
+    "Gå offline",
+    "Är du online?"
+  ],
+  "tags": [
+    "privacy",
+    "network",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-guardian/main/res/icon.png"
+}

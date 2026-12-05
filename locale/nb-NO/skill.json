@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-guardian.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-guardian",
+  "package_name": "ovos-skill-guardian",
+  "pip_spec": "ovos-skill-guardian",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Vokter",
+  "description": "Personvernet ditt med stemmen: hva assistenten har sendt ut i dag, hvem som hører hva du sier, og å gå av nett så ingenting av det du sier, forlater enheten.",
+  "examples": [
+    "Hva har du sendt ut i dag?",
+    "Hvem hører hva jeg sier?",
+    "Hva skjedde nå?",
+    "Gå av nett",
+    "Er du på nett?"
+  ],
+  "tags": [
+    "privacy",
+    "network",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-guardian/main/res/icon.png"
+}
