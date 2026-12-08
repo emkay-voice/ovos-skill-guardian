@@ -91,6 +91,7 @@ def test_every_dialog_exists(lang):
         assert f'"{intent.name}"' in code, intent.name
     names = ["sent_today", "sent_today_more", "times", "times_one", "and", "sent_nothing", "no_log",
              "stt_local", "stt_browser", "stt_remote_seen", "stt_remote", "retry_online", "staying_offline", "offline_again", "offline_needs_local_speech", "offline_refused",
+             "xray_showing",
              *(f"kind_{k}" for k in pkg.KINDS)]
     for d in names:
         assert (loc / f"{d}.dialog").read_text(encoding="utf-8").strip(), d
@@ -174,6 +175,28 @@ def ask_what_happened(skill, session="s1"):
     skill.bus.emit(Message("recognizer_loop:utterance", {"utterances": ["what just happened"]}, ctx))
     skill.handle_what_happened(Message("x", {}, ctx))
     return said(skill)
+
+
+def test_show_how_opens_the_xray(skill):
+    """Where the OVOS has an x-ray (Emkay), it is shown and Guardian says so in a line."""
+    shown = []
+    skill.bus.on("emkay.xray.ping", lambda m: skill.bus.emit(
+        (Message.deserialize(m) if isinstance(m, str) else m).response({"available": True, "depth": 1})))
+    skill.bus.on("emkay.xray.show", lambda m: shown.append(m))
+    turn(skill, "what time is it", "ovos-skill-date-time.openvoiceos", "what_time_is_it.intent", "It's 10 past 1.")
+    skill.handle_show_how(Message("x", {}, {"session": {"session_id": "s1"}}))
+    assert len(shown) == 1
+    assert last(skill) == "xray_showing"
+
+
+def test_show_how_without_an_xray_says_what_happened(skill):
+    """On an OVOS without one, nothing answers the ping: what happened, in words."""
+    write(skill, [])
+    turn(skill, "what time is it", "ovos-skill-date-time.openvoiceos", "what_time_is_it.intent", "It's 10 past 1.")
+    ctx = {"session": {"session_id": "s1"}}
+    skill.bus.emit(Message("recognizer_loop:utterance", {"utterances": ["show me how you understood that"]}, ctx))
+    skill.handle_show_how(Message("x", {}, ctx))
+    assert "“what time is it”" in said(skill)
 
 
 def test_what_happened_nothing(skill):

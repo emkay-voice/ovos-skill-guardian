@@ -17,6 +17,7 @@ device's PHAL plugin to switch; other devices can answer the same messages.
 "What did you send out today?"   "Hvad har du sendt ud i dag?"
 "Who hears what I say?"          "Hvem hører hvad jeg siger?"
 "What just happened?"            "Hvad skete der lige?"
+"Show me how you understood it"  "Vis mig hvordan du forstod det"
 "Go offline" / "Go online"       "Gå offline" / "Gå online"
 "Privacy on" / "Privacy off"     "Privatliv til" / "Privatliv fra"
 "Block the internet"             "Luk for internettet"
@@ -36,6 +37,13 @@ device's PHAL plugin to switch; other devices can answer the same messages.
   which every OpenVoiceOS has (what was said, the `ovos.intent.matched`
   notification, who spoke); the network part needs the log. Per session, so
   each device hears about its own last question, for half an hour.
+- **Show me how you understood it**: on an assistant with an x-ray screen
+  (Emkay, `emkay.xray.*` – see
+  [docs/xray.md](https://github.com/emkay-voice/emkay/blob/main/docs/xray.md)),
+  the sentence before is shown step by step: what was heard, each pipeline
+  stage with how sure it was and who won, what left the house, and which
+  voice answered. Where nothing answers `emkay.xray.ping`, Guardian says
+  what happened instead, as above.
 - **Who hears me**: where speech recognition happens. From the STT plugin
   in the configuration: on the device (Whisper, Røst, Vosk …), the
   browser's own recognition (Google in Chrome, Apple in Safari), or a
