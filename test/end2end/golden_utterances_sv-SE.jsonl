@@ -1,0 +1,21 @@
+{"utterance": "är du online", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "är du offline", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "är endast lokalt på", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "gå offline", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "slå på endast lokalt läge", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "starta endast lokalt", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "gå online", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "stäng av endast lokalt läge", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "slå av endast lokalt", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "vad har du skickat ut i dag", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "vad har du kontaktat i dag", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "vem har du pratat med i dag", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "visa mig hur du förstod det", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "visa mig hur du förstod den", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "hur förstod du det", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "vad hände nyss", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "vad hände just nu", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "vad hände där", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "vem hör vad jag säger", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
+{"utterance": "vart tar min röst vägen", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
+{"utterance": "vart tar min tal vägen", "lang": "sv-SE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}

@@ -1,0 +1,21 @@
+{"utterance": "ben je online", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "ben je offline", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "staat alleen lokaal aan", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "ga offline", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "zet alleen lokaal aan", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "schakel alleen lokaal aan", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "ga online", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "zet alleen lokaal uit", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "schakel alleen lokaal uit", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "wat heb je vandaag naar buiten gestuurd", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "wat heb je vandaag naar het internet gestuurd", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "wat heb je vandaag benaderd", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "laat zien hoe je dat begreep", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "laat zien hoe je het begreep", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "hoe heb je dat begrepen", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "wat gebeurde er net", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "wat gebeurde er zojuist", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "wat gebeurde er daar", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "wie hoort wat ik zeg", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
+{"utterance": "waar gaat mijn stem naartoe", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
+{"utterance": "waar gaat mijn spraak naartoe", "lang": "nl-NL", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}

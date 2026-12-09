@@ -1,0 +1,21 @@
+{"utterance": "estás conectado", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "estás desconectado", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "o modo só local está activado", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "desconéctate", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "activa o modo só local", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "pon o modo só local", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "conéctate", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "desactiva o modo só local", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "quita o modo só local", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "que enviaches fóra hoxe", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "que enviaches a internet hoxe", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "que contactaches hoxe", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "amósame como o entendiches", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "como o entendiches", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "amósame o que oíches", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "que acaba de pasar", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "que pasou agora mesmo", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "que pasou aí", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "quen oe o que digo", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
+{"utterance": "a onde vai a miña voz", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
+{"utterance": "a quen lle mandas a miña voz", "lang": "gl-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}

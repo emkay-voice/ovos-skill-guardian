@@ -1,0 +1,21 @@
+{"utterance": "estàs connectat", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "estàs desconnectat", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "el mode només local està activat", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "desconnecta't", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "activa el mode només local", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "posa el mode només local", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "connecta't", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "desactiva el mode només local", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "treu el mode només local", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "què has enviat fora avui", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "què has enviat a internet avui", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "què has contactat avui", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "mostra'm com ho has entès", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "com ho has entès", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "mostra'm què has sentit", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "què acaba de passar", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "què ha passat ara mateix", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "què ha passat aquí", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "qui sent el que dic", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
+{"utterance": "on va la meva veu", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
+{"utterance": "a qui envies la meva veu", "lang": "ca-ES", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}

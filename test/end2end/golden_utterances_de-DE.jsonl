@@ -1,0 +1,21 @@
+{"utterance": "bist du online", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "bist du offline", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "ist nur lokal an", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "are_you_online.intent", "machine_generated": true}
+{"utterance": "geh offline", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "schalte nur lokal ein", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "aktiviere nur lokal", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_offline.intent", "machine_generated": true}
+{"utterance": "geh online", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "schalte nur lokal aus", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "deaktiviere nur lokal", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "go_online.intent", "machine_generated": true}
+{"utterance": "was hast du heute nach draußen geschickt", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "was hast du heute ins internet geschickt", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "was hast du heute kontaktiert", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "sent_today.intent", "machine_generated": true}
+{"utterance": "zeig mir wie du das verstanden hast", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "zeig mir wie du es verstanden hast", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "wie hast du das verstanden", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "show_how.intent", "machine_generated": true}
+{"utterance": "was ist gerade passiert", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "was ist eben passiert", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "was ist da passiert", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "what_happened.intent", "machine_generated": true}
+{"utterance": "wer hört was ich sage", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
+{"utterance": "wohin geht meine stimme", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
+{"utterance": "wohin geht meine sprache", "lang": "de-DE", "skill_id": "ovos-skill-guardian.emkay-voice", "intent_label": "who_hears_me.intent", "machine_generated": true}
