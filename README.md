@@ -1,4 +1,4 @@
-# <img src='res/icon.png' width='50' height='50' style='vertical-align:bottom'/> Guardian
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-guardian/main/res/icon.png' width='50' height='50' style='vertical-align:bottom'/> Guardian
 
 An [OpenVoiceOS](https://openvoiceos.org) skill for your privacy, by voice:
 it tells what the assistant sent out on the network today and who hears
@@ -52,8 +52,8 @@ device's PHAL plugin to switch; other devices can answer the same messages.
 In all twelve languages Emkay ships: English, Danish, German, Dutch, French,
 Spanish, Italian, Portuguese (BR and PT), Catalan, Galician and Basque. The
 translations other than English and Danish are in
-[`tools/translations.py`](tools/translations.py) and, for *what just
-happened*, [`tools/what_happened.py`](tools/what_happened.py), so they can be
+[`tools/translations.py`](https://github.com/emkay-voice/ovos-skill-guardian/blob/main/tools/translations.py) and, for *what just
+happened*, [`tools/what_happened.py`](https://github.com/emkay-voice/ovos-skill-guardian/blob/main/tools/what_happened.py), so they can be
 reviewed in one place.
 
 ## The log
