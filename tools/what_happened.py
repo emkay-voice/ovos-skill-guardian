@@ -77,7 +77,7 @@ T = {
   ["Mientras tanto he contactado con {list}.", "Para responder he contactado con {list}."],
   ["Nada ha salido del dispositivo.", "No se ha enviado nada."],
   "¿Qué acaba de pasar?"),
-"it-IT": (["(cosa|che cosa) è appena successo", "cosa è successo (proprio ora|adesso)", "perché (hai detto|hai risposto|mi hai risposto) così",
+"it-IT": (["(cosa|che cosa) è appena successo", "cosa è successo (proprio ora|adesso|lì)", "perché (hai detto|hai risposto|mi hai risposto) così",
            "(chi|quale skill) (ha risposto|mi ha risposto)", "spiega cosa hai appena fatto", "cosa (hai appena fatto|hai fatto ora)"],
   ["Non ho sentito niente nell'ultima mezz'ora.", "Non è successo niente nell'ultima mezz'ora."],
   ["Hai detto «{said}».", "Ho sentito «{said}»."],
