@@ -1,2 +1,2 @@
-L'ha presa la skill {skill}, come {intent}.
-È andata alla skill {skill}, come {intent}.
+Se n'è occupata la skill {skill}, come {intent}.
+È passato alla skill {skill}, come {intent}.

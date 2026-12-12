@@ -1,4 +1,4 @@
 sei online
 sei offline
-la modalità solo locale è (attiva|spenta)
-usi internet [adesso]
+la modalità solo locale è (attiva|disattivata|spenta)
+(usi|stai usando) internet [adesso]
