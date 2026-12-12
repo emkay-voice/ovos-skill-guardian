@@ -6,9 +6,9 @@
   "license": "Apache-2.0",
   "author": "emkay-voice",
   "name": "Guardiano",
-  "description": "La tua privacy con la voce: cosa ha inviato oggi l'assistente, chi sente quello che dici e la modalità offline, così niente di quello che dici esce dal dispositivo.",
+  "description": "La tua privacy, a voce: cosa ha inviato oggi l'assistente, chi sente quello che dici e la modalità offline, perché niente di quello che dici esca dal dispositivo.",
   "examples": [
-    "Cosa hai inviato fuori oggi?",
+    "Cosa hai inviato oggi?",
     "Chi sente quello che dico?",
     "Cosa è appena successo?",
     "Vai offline",
