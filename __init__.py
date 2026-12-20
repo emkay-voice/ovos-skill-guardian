@@ -51,6 +51,7 @@ import time
 from collections import Counter
 
 from ovos_bus_client.message import Message
+from ovos_bus_names import add_event_both
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 from ovos_workshop.decorators import intent_handler
@@ -209,16 +210,17 @@ class GuardianSkill(OVOSSkill):
     def initialize(self):
         # what just happened: per session, the turn going on and the one before
         self.turns = {}
-        self.add_event("recognizer_loop:utterance", self._on_utterance, speak_errors=False)
+        # under the old names and the ovos.* ones (ovos-bus-names), once
+        add_event_both(self, "recognizer_loop:utterance", self._on_utterance, speak_errors=False)
         self.add_event("ovos.intent.matched", self._on_matched, speak_errors=False)
-        self.add_event("speak", self._on_speak, speak_errors=False)
+        add_event_both(self, "speak", self._on_speak, speak_errors=False)
         # the network log as it happens, from ovos-network-log in any OVOS
         # process or container (the file may be in another container)
         self.heard = []
         self.add_event("ovos.network.request", self._on_request, speak_errors=False)
         # local only and a question that needed the internet: offer to go
         # online for that one question, ask it again, and go back offline
-        self.add_event("complete_intent_failure", self._on_failure, speak_errors=False)
+        add_event_both(self, "complete_intent_failure", self._on_failure, speak_errors=False)
         # a skill's handler that raised (its "An error occurred …" has no dialog name)
         self.add_event("mycroft.skill.handler.error", self._on_failure, speak_errors=False)
         self.add_event("ovos.utterance.handled", self._on_handled, speak_errors=False)

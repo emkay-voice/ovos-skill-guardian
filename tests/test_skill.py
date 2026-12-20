@@ -226,6 +226,22 @@ def test_what_happened_when_nobody_understood(skill):
     assert "understood it" in text and "blorp the zibble" in text
 
 
+def test_what_happened_on_a_bus_that_sends_both_names(skill):
+    """An alpha OVOS sends each message under its old and its ovos.* name:
+    the turn is heard once, under either."""
+    write(skill, [])
+    ctx = {"session": {"session_id": "s1"}}
+    for name in ("recognizer_loop:utterance", "ovos.utterance.handle"):
+        skill.bus.emit(Message(name, {"utterances": ["what time is it"]}, ctx))
+    skill.bus.emit(Message("ovos.intent.matched", {"skill_id": "ovos-skill-date-time.openvoiceos",
+                                                    "intent_name": "what_time_is_it.intent"}, ctx))
+    for name in ("ovos.utterance.speak", "speak"):
+        skill.bus.emit(Message(name, {"utterance": "It's 10 past 1."},
+                               {**ctx, "skill_id": "ovos-skill-date-time.openvoiceos"}))
+    text = ask_what_happened(skill)
+    assert text.count("It's 10 past 1.") == 1 and text.count("what time is it”") == 1
+
+
 def test_what_happened_is_per_session(skill):
     turn(skill, "what time is it", "ovos-skill-date-time.openvoiceos", "", "One o'clock.", session="kitchen")
     assert "half hour" in ask_what_happened(skill, session="bedroom")
