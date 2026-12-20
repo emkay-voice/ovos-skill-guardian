@@ -38,11 +38,10 @@ device's PHAL plugin to switch; other devices can answer the same messages.
   notification, who spoke); the network part needs the log. Per session, so
   each device hears about its own last question, for half an hour.
 - **Show me how you understood it**: on an assistant with an x-ray screen
-  (Emkay, `emkay.xray.*` – see
-  [docs/xray.md](https://github.com/emkay-voice/emkay/blob/main/docs/xray.md)),
+  ([ovos-xray](https://github.com/emkay-voice/ovos-xray), shown by Emkay),
   the sentence before is shown step by step: what was heard, each pipeline
   stage with how sure it was and who won, what left the house, and which
-  voice answered. Where nothing answers `emkay.xray.ping`, Guardian says
+  voice answered. Where nothing answers `ovos.xray.ping`, or no screen shows it, Guardian says
   what happened instead, as above.
 - **Who hears me**: where speech recognition happens. From the STT plugin
   in the configuration: on the device (Whisper, Røst, Vosk …), the
