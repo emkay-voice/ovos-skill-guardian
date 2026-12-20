@@ -2,12 +2,12 @@
 # (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
 
 emits:
-  emkay.xray.ping:
-    when: 'show the sentence before step by step, where this OVOS has an x-ray (Emkay: emkay.xray.*, docs/xray.md
-      in emkay-voice/emkay)'
-  emkay.xray.show:
-    when: 'show the sentence before step by step, where this OVOS has an x-ray (Emkay: emkay.xray.*, docs/xray.md
-      in emkay-voice/emkay)'
+  ovos.xray.ping:
+    owner: emkay
+    when: '"show me how you understood that": is there an x-ray (ovos-xray), and does a screen show it?'
+  ovos.xray.show:
+    owner: emkay
+    when: '"show me how you understood that": opens the x-ray on the sentence before, where a screen shows it'
   ovos.guardian.local_only.response:
     when: answers ovos.guardian.local_only
     data: '{enabled, error}'
@@ -26,8 +26,9 @@ emits:
 listens:
   complete_intent_failure:
     does: knows no skill understood a sentence
-  emkay.xray.ping.response:
-    does: the answer to emkay.xray.ping, which it asked
+  ovos.xray.ping.response:
+    owner: emkay
+    does: the answer to ovos.xray.ping, which it asked
   mycroft.skill.handler.error:
     does: knows a skill's handler failed
   ovos.guardian.local_only:

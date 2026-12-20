@@ -81,10 +81,10 @@ GUARDIAN_NETWORK = "ovos.guardian.network"
 GUARDIAN_STATUS = "ovos.guardian.status"
 GUARDIAN_LOCAL_ONLY = "ovos.guardian.local_only"
 #: the x-ray: how a sentence was understood, step by step, on a screen
-#: (Emkay; emkay-voice/emkay, docs/xray.md). Where nothing answers the
-#: ping there is none, and Guardian says what happened instead
-XRAY_PING = "emkay.xray.ping"
-XRAY_SHOW = "emkay.xray.show"
+#: (ovos-xray, shown by Emkay). Where nothing answers the ping, or nothing
+#: shows it, Guardian says what happened instead
+XRAY_PING = "ovos.xray.ping"
+XRAY_SHOW = "ovos.xray.show"
 #: the periods the control panel's page offers, in days back from today
 PERIODS = {"today": 0, "yesterday": 1, "week": 6}
 #: the most requests one answer lists (the summary counts them all)
@@ -408,11 +408,11 @@ class GuardianSkill(OVOSSkill):
     @intent_handler("show_how.intent")
     def handle_show_how(self, message: Message):
         """Show the sentence before step by step, where this OVOS has an x-ray
-        (Emkay: emkay.xray.*, docs/xray.md in emkay-voice/emkay). Anywhere
+        shown on a screen (ovos-xray's ovos.xray.*, Emkay shows it). Anywhere
         else, say what happened instead."""
         has_xray = self.bus.wait_for_response(message.forward(XRAY_PING), XRAY_PING + ".response",
                                               timeout=1)
-        if not (has_xray and has_xray.data.get("available")):
+        if not (has_xray and has_xray.data.get("available") and has_xray.data.get("screen")):
             return self.handle_what_happened(message)
         # sent for this sentence: the screen shows the one before it
         self.bus.emit(message.forward(XRAY_SHOW))

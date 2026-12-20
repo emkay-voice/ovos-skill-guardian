@@ -180,9 +180,9 @@ def ask_what_happened(skill, session="s1"):
 def test_show_how_opens_the_xray(skill):
     """Where the OVOS has an x-ray (Emkay), it is shown and Guardian says so in a line."""
     shown = []
-    skill.bus.on("emkay.xray.ping", lambda m: skill.bus.emit(
-        (Message.deserialize(m) if isinstance(m, str) else m).response({"available": True, "depth": 1})))
-    skill.bus.on("emkay.xray.show", lambda m: shown.append(m))
+    skill.bus.on("ovos.xray.ping", lambda m: skill.bus.emit(
+        (Message.deserialize(m) if isinstance(m, str) else m).response({"available": True, "depth": 1, "screen": True})))
+    skill.bus.on("ovos.xray.show", lambda m: shown.append(m))
     turn(skill, "what time is it", "ovos-skill-date-time.openvoiceos", "what_time_is_it.intent", "It's 10 past 1.")
     skill.handle_show_how(Message("x", {}, {"session": {"session_id": "s1"}}))
     assert len(shown) == 1
